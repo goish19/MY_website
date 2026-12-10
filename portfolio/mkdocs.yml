@@ -1,0 +1,10 @@
+site_name: Ash!
+
+nav:
+ - Home: home.md
+ - work: work.md
+
+theme:
+  name: mkdocs
+
+
