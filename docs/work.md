@@ -16,7 +16,7 @@ I learned how these simulations run **Monte Carlo** methods to produce key outpu
   >>1. Clearance Studies for attachments  
   >>2. Fit and Finish Studies(What if cases considering RSS&Worst Case Tolerances)
 
-A small project related to One dimensional Stackup:-[Code_github](https://github.com/goish19/Dimensional_Engineering/blob/main/1D%20stackup%20version_1.py)
+A small project related to One dimensional Stackup:-[github](https://github.com/goish19/Dimensional_Engineering/blob/main/1D%20stackup%20version_1.py)
 
 ***
 
@@ -41,5 +41,5 @@ Warranty Analyst with current experience handling end-to-end warranty claims, in
 
 >Work Nature:  
   >>1. Deep dive analysis on claims failure rates  
-  >>2. Fit and Finish Studies(What if cases considering RSS&Worst Case Tolerances
+  >>2. Reporting and regular tracking
 ***

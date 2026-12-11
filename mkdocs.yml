@@ -1,0 +1,23 @@
+site_name: Ash!
+site_url: https://www.mkdocs.org/home.md
+
+nav:
+ - Home: home.md
+ - work: work.md
+
+theme:
+  name: material
+  font:
+     text: Roboto
+  palette:
+    - scheme: youtube
+      primary: indigo
+      toggle:
+        icon: material/weather-night
+        name: switch - Dark mode
+
+    - scheme: slate
+      primary: red
+      toggle:
+        icon: material/weather-sunny
+        name: switch - light mode
